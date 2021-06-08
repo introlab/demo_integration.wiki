@@ -1,1 +1,6 @@
-Projet de démonstration pour intégration continue. Ce projet peut servir de base pour la création de nouveaux projets.
+# Objectifs
+Projet de démonstration pour intégration continue. Ce projet peut servir de base pour la création de nouveaux projets. Nous souhaitons mettre en place des bonnes pratiques pour le développement logiciel, mais aussi pour la gestion de projets en robotique.
+
+ 
+
+
