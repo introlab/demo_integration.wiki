@@ -1,5 +1,5 @@
 # Objectifs
-Projet de démonstration pour intégration continue. Ce projet peut servir de base pour la création de nouveaux projets. Nous souhaitons mettre en place des bonnes pratiques pour le développement logiciel, mais aussi pour la gestion de projets en robotique. S.v.p. consultez la documentation [directement dans le dépôt](demo_integration).
+Projet de démonstration pour intégration continue. Ce projet peut servir de base pour la création de nouveaux projets. Nous souhaitons mettre en place des bonnes pratiques pour le développement logiciel, mais aussi pour la gestion de projets en robotique. S.v.p. consultez la documentation [directement dans le dépôt](https://github.com/introlab/demo_integration).
 
  
 
