@@ -1,1 +1,0 @@
-Création d'image docker automatique.
