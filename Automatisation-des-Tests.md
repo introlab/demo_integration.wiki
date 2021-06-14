@@ -1,1 +1,0 @@
-Automatiser avec GitHub Actions.
