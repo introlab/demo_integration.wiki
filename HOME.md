@@ -4,5 +4,5 @@ Projet de démonstration pour intégration continue. Ce projet peut servir de ba
  
 # Liens Utiles
 * [Vidéo GitHub Actions](https://www.youtube.com/watch?v=cP0I9w2coGU)
-
+* [Hosted Runners(GitHub)](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
 
